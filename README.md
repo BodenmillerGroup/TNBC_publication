@@ -12,7 +12,7 @@ Read the **Cancer Cell paper** here: <https://doi.org/10.1016/j.ccell.2025.06.01
 **11/2026:** The dataset has been added to the [imcdatasets](https://github.com/BodenmillerGroup/imcdatasets) R/Bioconductor package for easy community access.
 
 <p align="center">
-  <img src="images/TNBC_GraphicalAbstract.pdf" width="800">
+  <img src="images/TNBC_GraphicalAbstract.png" width="800">
 </p>
 
 ## Abstract
