@@ -1,9 +1,19 @@
 
 # A stratification system for breast cancer based on basoluminal tumor cells and spatial tumor architecture, Meyer et al., Cancer Cell, 2025 
 
+[![Paper](https://img.shields.io/badge/Paper-CancerCell-blue.svg)](https://doi.org/10.1016/j.ccell.2025.06.019)
+
 This repository contains all code scripts for the breast cancer study from Meyer et al., 2025.
 
 Read the **Cancer Cell paper** here: <https://doi.org/10.1016/j.ccell.2025.06.019>
+
+## News
+
+**11/2026:** The dataset has been added to the [imcdatasets](https://github.com/BodenmillerGroup/imcdatasets) R/Bioconductor package for easy community access.
+
+<p align="center">
+  <img src="images/TNBC_GraphicalAbstract.pdf" width="800">
+</p>
 
 ## Abstract
 
@@ -21,14 +31,39 @@ Most scripts are written in the statistical programming language **R**. All **R 
 
 ## Data access
 
-Raw data is provided on **zenodo** (IMC: <https://zenodo.org/records/10890543>, IF: <https://zenodo.org/records/10942403>, R data: <https://zenodo.org/records/15304181>) and **GEO** (scRNA-seq organoid data - GEO Series number: GSE298343).
+Raw data is provided on **Zenodo** and **GEO** as follows:  
 
-NOTE: We plan to add the processed dataset to the **imcdatasets** R/Bioconductor package (<https://github.com/BodenmillerGroup/imcdatasets>), which will facilitate easy community access and direct integration into computational workflows.
+| Data type | Repository | Link |
+|---|---|---|
+| Data analysis objects | Zenodo | [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.15304181.svg)](https://doi.org/10.5281/zenodo.15304181) |
+| IMC data | Zenodo | [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.10890543.svg)](https://doi.org/10.5281/zenodo.10890543) |
+| IF data | Zenodo | [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.10942403.svg)](https://doi.org/10.5281/zenodo.10942403) |
+| scRNAseq organoid data | GEO | GEO Series number: GSE298343 |
+
+The processed dataset is also part of the [imcdatasets](https://github.com/BodenmillerGroup/imcdatasets) R/Bioconductor package (as of 3.24) and can be accessed as follows:
+
+``` r
+library(imcdatasets)
+
+# Load single cell data
+sce <- Meyer_2025_TripleNegativeBreastCancer(data_type = "sce")
+
+# Load images and masks
+images <- Meyer_2025_TripleNegativeBreastCancer(data_type = "images")
+masks <- Meyer_2025_TripleNegativeBreastCancer(data_type = "masks")
+
+# Documentation
+?imcdatasets::Meyer_2025_TripleNegativeBreastCancer()
+```
+
+## License 
+[![License: MIT](https://img.shields.io/badge/License-MIT-181717.svg)](LICENSE)
 
 ## Issues
+[![GitHub](https://img.shields.io/badge/GitHub-issues-181717.svg?logo=github&logoColor=white)](https://github.com/BodenmillerGroup/TNBC_publication/issues)
 
 For problems and questions, please open an issue [here](https://github.com/BodenmillerGroup/TNBC_publication/issues).
 
-## Code-related contact
+## ✉️ Code-related contact
 
 [Lasse Meyer](https://github.com/lassedochreden) lasse.meyer 'at' dqbm.uzh.ch
